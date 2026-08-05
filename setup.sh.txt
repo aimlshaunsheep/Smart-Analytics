@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# Install correct versions
+# Fallback - older stable versions
 pip install --force-reinstall --no-cache-dir \
-    streamlit==1.62.0 \
-    starlette==0.46.0 \
-    uvicorn==0.30.0 \
+    streamlit==1.35.0 \
+    starlette==0.27.0 \
+    uvicorn==0.27.0 \
     pandas>=2.0.0 \
     numpy>=1.24.0 \
     plotly>=5.14.0 \
