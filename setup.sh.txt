@@ -1,13 +1,13 @@
 #!/bin/bash
 
-# Remove everything
+# Remove conflicting packages
 pip uninstall -y streamlit starlette uvicorn
 
-# Install OLDER stable versions that definitely work together
+# Install compatible versions
 pip install --no-cache-dir \
-    streamlit==1.35.0 \
-    starlette==0.27.0 \
-    uvicorn==0.27.0 \
+    streamlit==1.62.0 \
+    starlette==0.46.0 \
+    uvicorn==0.30.0 \
     pandas>=2.0.0 \
     numpy>=1.24.0 \
     plotly>=5.14.0 \
